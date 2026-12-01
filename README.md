@@ -1,7 +1,2 @@
-<h1 class="headline">WEB DEVELOPMENT AND INFRASTRUCTURE</h1>
+<h1><strong>WEB DEVELOPMENT AND INFRASTRUCTURE</strong></h1>
 
-<style>
-  .headline {
-    font-family: "Courier New", monospace;
-  }
-</style>
