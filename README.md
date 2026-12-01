@@ -1,2 +1,2 @@
-<h1><b>WEB DEVELOPMENT AND INFRASTRUCTURE</b></h1>
+<h1><strong>WEB <i>DEVELOPMENT</i> AND <i>INFRASTRUCTURE</i></strong></h1>
 
